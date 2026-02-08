@@ -1,0 +1,93 @@
+.form-check-label {
+  padding: 12px 20px;
+  font-size: 18px;
+  margin: 10px;
+  border: 2px solid transparent;
+  border-radius: 10px;
+  font-family: "Poppins", sans-serif;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  display: inline-block;
+  background: #f7f7f7;
+  color: #333;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.form-check-label:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.15);
+}
+
+.text {
+  font-size: 18px;
+  color: #444;
+  display: flex;
+  align-items: center;
+}
+
+.form-check-label.active {
+  background: linear-gradient(135deg, #13a1ce, #00d4ff);
+  color: #fff;
+  font-weight: 600;
+  user-select: none;
+  letter-spacing: 0.5px;
+  border-radius: 10px;
+  box-shadow: 0 6px 16px rgba(19, 159, 206, 0.4);
+}
+
+.form-check-label.inactive {
+  user-select: none;
+  opacity: 0.85;
+  text-align: center;
+  border-radius: 10px;
+  background: #eee;
+  color: #555;
+  transition: all 0.3s ease;
+}
+
+.form-check-label.inactive:hover {
+  background: linear-gradient(135deg, #b50bd3, #e94de6);
+  color: #fff;
+  opacity: 1;
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(181, 11, 211, 0.4);
+}
+
+
+
+/* .form-check-label {
+  padding: 10px    15px;
+  font-size: 18px;
+  border: 2px solid black;
+  margin: 10px;
+}
+
+
+.text {
+  font-size: 18px;
+  color: black;
+  align-items: center;
+}
+
+.form-check-label.active {
+  background-color: rgb(19, 159, 206);
+  font-weight: bold;
+  user-select: none;
+  letter-spacing: 0.5px;
+  border-radius: 1px;
+  cursor: pointer;
+}
+
+.form-check-label.inactive {
+  user-select: none;
+  cursor: pointer;
+  letter-spacing: 0.5px;
+  opacity: 0.8;
+  text-align: center;
+  border-radius: 5px;
+}
+
+.inactive:hover{
+  background-color: rgb(181, 11, 211);
+  opacity: 0.95;
+} */

@@ -1,0 +1,120 @@
+.select_main_container {
+  flex-grow: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #ffecd2, #fcb69f);
+  font-family: "Poppins", sans-serif;
+}
+
+.container {
+  width: 80%;
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 40px 30px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: #333;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.container:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+}
+
+.BN-btn {
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+  color: #fff;
+  margin-top: 25px;
+  font-size: 20px;
+  font-weight: 600;
+  text-align: center;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(255, 105, 180, 0.4);
+}
+
+.BN-btn::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.4);
+  transform: skewX(-20deg);
+  transition: 0.5s;
+}
+
+.BN-btn:hover::before {
+  left: 100%;
+}
+
+.BN-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 18px rgba(255, 105, 180, 0.5);
+}
+
+.wrapper {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+
+
+/* .select_main_container {
+  flex-grow: 1;
+
+}
+
+.container{
+ width: 80%;
+ margin: 30px auto;
+ padding: 30px 30px 0 30px;
+ background-color: wheat;
+ border: 1px solid black;
+ color: #fff;
+ border-radius: 5px;
+ box-shadow: 5px 5px 5px rgba(233, 0, 148, 0.6);
+}
+
+.BN-btn {
+  background-color: whitesmoke;
+  color: black;
+  margin-top: 20px ;
+  left: 10px;
+  font-size: 25px;
+  font-weight: bold;
+  text-align: center;
+  padding: 10px ;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  border: 2px solid black;
+  position: relative;
+}
+
+.BN-btn:hover {
+  background-color: blanchedalmond;
+  color: #503c84;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.wrapper {
+  display: flex;
+  overflow: visible;
+  flex-grow: 0;
+} */

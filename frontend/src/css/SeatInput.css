@@ -1,0 +1,57 @@
+.seats {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 10px 15px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #fceabb, #f8b500);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+    max-width: fit-content;
+    margin: 10px auto;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.seats:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 22px rgba(0,0,0,0.25);
+}
+
+.seat-input {
+    width: 120px;
+    border-radius: 10px;
+    text-align: center;
+    padding: 8px 12px;
+    border: 2px solid #503c84;
+    font-size: 16px;
+    font-weight: 500;
+    color: #333;
+    outline: none;
+    transition: all 0.3s ease;
+    background: #fff;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.seat-input:focus {
+    border-color: #ff6b6b;
+    box-shadow: 0 6px 15px rgba(255, 107, 107, 0.4);
+    transform: scale(1.05);
+}
+
+
+/* .seats {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    max-width: fit-content;
+}
+
+.seat-input {
+    width: 50%;
+    border-radius: 10px;
+    margin-left: 10px;
+    text-align: center;
+    padding: 5px;
+    border: none !important;
+} */
