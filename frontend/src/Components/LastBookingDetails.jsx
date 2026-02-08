@@ -11,7 +11,7 @@ const LastBookingDetails = () => {
   useEffect(() => {
     handleGetBooking()
 
-  }, [])
+  }, [handleGetBooking])
 
 
   return (

@@ -9,7 +9,7 @@ import BsContext from '../Context/BsContext'
 
 const Home = () => {
   const context = useContext(BsContext)
-  const { movie, time, seat, handleGetBooking, handlePostBooking, setErrorPopup, setErrorMessage } = context;
+  const { movie, handlePostBooking, setErrorPopup, setErrorMessage } = context;
 
 
   const handleBookNow = () => {

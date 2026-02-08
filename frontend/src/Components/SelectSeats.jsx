@@ -8,7 +8,7 @@ import SeatInputs from './SeatInputs' // Assuming you have a SeatInputs componen
 const SelectSeats = () => {
 
   const context = useContext(BsContext);
-  const { Seat, changeSeats } = context;
+  const {changeSeats } = context;
 
   return (
     <div className='SS_wrapper'>
