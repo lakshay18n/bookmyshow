@@ -1,6 +1,9 @@
 import BsContext from "./BsContext";
 import { useEffect, useState } from "react";
 
+// ✅ API URL - Environment variable se
+const API_URL = process.env.REACT_APP_API_URL || 'http://localhost:8080';
+
 const BsState = (props) => {
 
     const [errorPopup, setErrorPopup] = useState(false);
@@ -18,7 +21,8 @@ const BsState = (props) => {
     const [lastBookingDetails, setLastBookingDetails] = useState(null);
 
     const handlePostBooking = async () => {
-        const response = await fetch('http://localhost:8080/api/booking', {
+        // ✅ Updated URL
+        const response = await fetch(`${API_URL}/api/booking`, {
             method: 'POST',
             headers: {
                 'Content-Type': 'application/json',
@@ -46,7 +50,8 @@ const BsState = (props) => {
     }
 
     const handleGetBooking = async () => {
-        const response = await fetch('http://localhost:8080/api/booking', {
+        // ✅ Updated URL
+        const response = await fetch(`${API_URL}/api/booking`, {
             method: 'GET',
         });
 
